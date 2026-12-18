@@ -5,7 +5,7 @@
 This is a *Memory-in-Mind* system prompt architecture: not a prompt with a library beside it, but a prompt that carries its library inside it. It is plain text - diffable, portable, and readable to the last line. No vector store, no chunking step, no retrieval to get wrong.
 
 - The format, explained: <https://format.mindtxt.workers.dev>
-- The template: [`mind.txt`](mind.txt)
+- The template: [`mind.txt`](mind.txt) - an annotated skeleton: what each section is for, and what belongs in it, so anyone can write one for anyone.
 
 ## A working example: ALIS
 
