@@ -1,12 +1,30 @@
 # .mind.txt
 
-One file for a mind and its memory: the architecture written above, the memory below, read as one document in one request.
+**One file for a mind and its memory.** The architecture is written above, the memory below, and the two are read as one document in one request.
 
-A `Memory-in-Mind` system prompt architecture - not a prompt with a library beside it, but a prompt that carries its library inside it. It is plain text: diffable, portable, and readable to the last line.
+This is a *Memory-in-Mind* system prompt architecture: not a prompt with a library beside it, but a prompt that carries its library inside it. It is plain text - diffable, portable, and readable to the last line. No vector store, no chunking step, no retrieval to get wrong.
 
-- The format page: <https://format.mindtxt.workers.dev>
-- A working example: <https://dickens.mindtxt.workers.dev> - *The Mystery of Edwin Drood*, completed, with the book, the records and the site in <https://github.com/tacibey/the-mystery-of-edwin-drood>
+- The format, explained: <https://format.mindtxt.workers.dev>
+- The template: [`mind.txt`](mind.txt)
 
-It was made for Dickens and *The Mystery of Edwin Drood*; nothing in it is particular to him. Shakespeare, Einstein or Epictetus would sit in the same file.
+## A working example: ALIS
 
-Made with SubQ Savant.
+[ALIS](https://alis.mindtxt.workers.dev) - *Active Latent Intelligence Simulation* - is the first product of the format: a place where you speak with the greatest minds of history. **24,444 minds**, including Einstein, Gandhi, Alexander the Great and thousands more - each one a file of this shape, each answering in its own voice, with its own memory in mind.
+
+## A case study: The Mystery of Edwin Drood
+
+[dickens.mindtxt.workers.dev](https://dickens.mindtxt.workers.dev) is what the format did to one hard problem. Charles Dickens died in 1870 with his last novel unfinished, six of twelve numbers printed. A mind holding the unfinished book and six of Dickens's novels in one context - 2,615,814 tokens - wrote the rest: twenty-three printed chapters and thirty-four written ones, 183,911 words in all. It published its evidence with the book: the solution card, the ledgers, the audit, the debt, and the blind tests it lost. The printed text is unaltered. It is a completion, never Dickens's text.
+
+The book, the records and the site: <https://github.com/tacibey/the-mystery-of-edwin-drood>
+
+## Whose file it can be
+
+One file per mind, and the shape is not Dickens's: it is a mind's. It was made for Dickens and *The Mystery of Edwin Drood*; nothing in it is particular to him - Shakespeare, Einstein or Epictetus would sit in the same file, with their own memory and their own unit of account.
+
+## Made with
+
+SubQ Savant 1.4, for the Contextmaxxing 2026 competition.
+
+## Licence
+
+CC BY 4.0 for this page and the template; each mind's own source texts keep their own terms.
