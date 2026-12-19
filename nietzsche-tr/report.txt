@@ -1,0 +1,9 @@
+pairs judged: 52
+ours win rate: 88.5%  (ties count half)
+  subq: 88.5% over 52
+  ours in A: 88.5% over 26
+  ours in B: 88.5% over 26
+  fidelity : ours 4.65  ref 3.38
+  turkish  : ours 3.81  ref 4.69
+  register : ours 4.42  ref 3.85
+  terms    : ours 4.27  ref 3.54

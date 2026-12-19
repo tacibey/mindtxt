@@ -115,6 +115,14 @@
 
 <p>The file itself, as it is served: <a href="https://dickens.mindtxt.workers.dev/dickens.mind.txt">dickens.mind.txt</a> - the architecture, then the memory, in one document.</p>
 
+<h2>Measured</h2>
+<p>One test, run honestly. A German-to-Turkish translator of Nietzsche's prose as a single <code>.mind.txt</code> instrument - <em>no memory block at all</em> - on SubQ Savant 1.4, against the Turkish translations published by the Araragi Project (made with GPT-6.3 Astra Ultra). 26 passages, 52 blind pairwise comparisons in both orders, judged by Savant in a clean context.</p>
+<table>
+  <tr><th></th><th>win rate</th><th>fidelity</th><th>turkish</th><th>register</th><th>terms</th></tr>
+  <tr><td>mind.txt v1.4</td><td>88.5%</td><td>4.65 / 3.38</td><td>3.81 / 4.69</td><td>4.42 / 3.85</td><td>4.27 / 3.54</td></tr>
+</table>
+<p>It wins the comparison, and wins fidelity, register and terminology; it <em>loses naturalness</em> to the reference. One call, one answer, no pipeline, no retrieval - the whole method in one file. A small trial, not a law: one task, one judge for most pairs, 52 comparisons; on another task the result could go the other way.</p>
+
 <footer>
   <p>Made with SubQ Savant 1.4, for the Contextmaxxing 2026 competition. The mind architecture and the memory are one document: architecture above, memory below.</p>
   <div class="links">
