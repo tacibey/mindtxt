@@ -26,7 +26,9 @@ One file per mind, and the shape is not Dickens's: it is a mind's. It was made f
 One test, run honestly. A German-to-Turkish translator of Nietzsche's prose as a single `.mind.txt`
 instrument, **with no memory block at all**, on SubQ Savant 1.4 - against the Turkish translations
 published by the Araragi Project, made with **GPT-6.3 Astra Ultra**. 26 passages, 52 blind pairwise
-comparisons in both orders, judged by Savant in a clean context:
+comparisons in both orders, judged blind by SubQ Savant 1.4 in a clean context - with two
+Nemotron judges (nemotron-3-ultra-550b and nemotron-3.5-super-vl) also run on part of the pairs, agreeing
+in direction (87.5% over 48 pairs, 95.5% over 22):
 
 | | win rate | fidelity | turkish | register | terms |
 |---|---|---|---|---|---|
