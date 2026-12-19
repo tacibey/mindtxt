@@ -17,11 +17,15 @@ This is a *Memory-in-Mind* system prompt architecture: not a prompt with a libra
 
 The book, the records and the site: <https://github.com/tacibey/the-mystery-of-edwin-drood>
 
+## Whose file it can be
+
+One file per mind, and the shape is not Dickens's: it is a mind's. It was made for Dickens and *The Mystery of Edwin Drood*; nothing in it is particular to him - Shakespeare, Einstein or Epictetus would sit in the same file, with their own memory and their own unit of account.
+
 ## Measured: a blind translation trial
 
 One test, run honestly. A German-to-Turkish translator of Nietzsche's prose as a single `.mind.txt`
 instrument, **with no memory block at all**, on SubQ Savant 1.4 - against the Turkish translations
-published by the Araragi Project, made with GPT-6.3 Astra Ultra. 26 passages, 52 blind pairwise
+published by the Araragi Project, made with **GPT-6.3 Astra Ultra**. 26 passages, 52 blind pairwise
 comparisons in both orders, judged by Savant in a clean context:
 
 | | win rate | fidelity | turkish | register | terms |
@@ -33,10 +37,6 @@ reference. One call, one answer, no pipeline, no retrieval - and the whole metho
 
 This is a small trial, not a law: one task, one judge for most pairs, 52 comparisons. On another task
 the result could go the other way. The working notes are in [`nietzsche-tr/`](nietzsche-tr/).
-
-## Whose file it can be
-
-One file per mind, and the shape is not Dickens's: it is a mind's. It was made for Dickens and *The Mystery of Edwin Drood*; nothing in it is particular to him - Shakespeare, Einstein or Epictetus would sit in the same file, with their own memory and their own unit of account.
 
 ## Made with
 
